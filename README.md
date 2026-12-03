@@ -8,10 +8,3 @@ Arquivos
 - app.js: lista encadeada e interações da página.
 Como abrir a versão web
 Abra o arquivo index.html em um navegador. Não é necessário instalar dependências.
-Como executar a versão de terminal
-É necessário ter Node.js 18 ou mais recente. No terminal, dentro desta pasta, execute:
-node index.js
-Operações da lista no terminal
-- Cadastrar no final (append) ou inserir em uma posição (insert)
-- Listar (toString), buscar (indexOf) e remover (remove / removeAt)
-- Consultar quantidade (size), verificar se está vazia (isEmpty) e limpar (clear)
