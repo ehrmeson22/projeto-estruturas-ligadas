@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f2ed" />
+    <title>Minha estante | Catálogo de livros</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#inicio" aria-label="Minha estante, início">
+          <span class="brand-mark" aria-hidden="true">e</span>
+          <span>entrelinhas</span>
+        </a>
+        <span class="topbar-note">SEU CATÁLOGO PESSOAL</span>
+      </header>
+
+      <main id="inicio">
+        <section class="intro" aria-labelledby="page-title">
+          <div>
+            <p class="eyebrow">BIBLIOTECA PESSOAL</p>
+            <h1 id="page-title">Uma estante feita <em>por você.</em></h1>
+            <p class="intro-copy">Guarde seus livros favoritos em um só lugar, um título de cada vez.</p>
+          </div>
+          <div class="book-count" aria-live="polite">
+            <span class="count-number" id="book-count">0</span>
+            <span class="count-label" id="count-label">livros na estante</span>
+          </div>
+        </section>
+
+        <div class="content-layout">
+          <aside class="add-panel" aria-labelledby="add-title">
+            <div class="panel-heading">
+              <span class="step-number">01</span>
+              <div>
+                <p class="eyebrow">NOVA LEITURA</p>
+                <h2 id="add-title">Adicionar livro</h2>
+              </div>
+            </div>
+
+            <form id="book-form">
+              <label for="book-title">Título</label>
+              <input id="book-title" name="title" type="text" maxlength="90" placeholder="Ex.: A hora da estrela" required />
+
+              <label for="book-author">Autor ou autora</label>
+              <input id="book-author" name="author" type="text" maxlength="70" placeholder="Ex.: Clarice Lispector" required />
+
+              <button class="primary-button" type="submit">
+                <span aria-hidden="true">＋</span> Guardar na estante
+              </button>
+              <p class="form-note">Os campos são obrigatórios.</p>
+            </form>
+          </aside>
+
+          <section class="shelf" aria-labelledby="shelf-title">
+            <div class="shelf-heading">
+              <div>
+                <p class="eyebrow">SEU ACERVO</p>
+                <h2 id="shelf-title">Estante</h2>
+              </div>
+              <div class="search-box">
+                <label class="visually-hidden" for="search">Buscar por título ou autor</label>
+                <span aria-hidden="true">⌕</span>
+                <input id="search" type="search" placeholder="Buscar livro..." autocomplete="off" />
+              </div>
+            </div>
+
+            <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+            <div class="book-grid" id="book-grid" aria-label="Livros cadastrados"></div>
+            <div class="empty-state" id="empty-state">
+              <div class="empty-icon" aria-hidden="true">↗</div>
+              <h3 id="empty-title">Sua estante começa aqui</h3>
+              <p id="empty-copy">Adicione um livro pelo formulário para vê-lo aparecer nesta página.</p>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <span>ENTRELINHAS</span>
+        <span>Feito para organizar boas histórias.</span>
+      </footer>
+    </div>
+  </body>
+</html>
